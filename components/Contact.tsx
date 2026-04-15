@@ -159,14 +159,15 @@ export default function Contact() {
 
               {/* Integrated Map BELOW */}
               <div className="glass-card rounded-3xl overflow-hidden border-glow h-[250px] md:h-[270px] lg:h-[290px]">
-  <iframe
-    src="https://www.google.com/maps?vet=10CAAQoqAOahcKEwjIkPLw3--TAxUAAAAAHQAAAAAQCg..i&pvq=Cg0vZy8xMWZudzE5em4xIhgKEmluZGlyYSBlbnRlcnByaXNlcxACGAM&lqi=ChJpbmRpcmEgZW50ZXJwcmlzZXNIgfXTsNOtgIAIWhwQABABGAAYASISaW5kaXJhIGVudGVycHJpc2VzkgEVd2F0ZXJwcm9vZmluZ19jb21wYW55&fvr=1&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a525c17d913dcc1:0xf70c3d07e0405aa2"
-    className="w-full h-full border-0"
-    loading="lazy"
-    referrerPolicy="no-referrer-when-downgrade"
-    allowFullScreen
-  ></iframe>
-</div>
+                <iframe
+                  src="https://www.google.com/maps?vet=10CAAQoqAOahcKEwjIkPLw3--TAxUAAAAAHQAAAAAQCg..i&pvq=Cg0vZy8xMWZudzE5em4xIhgKEmluZGlyYSBlbnRlcnByaXNlcxACGAM&lqi=ChJpbmRpcmEgZW50ZXJwcmlzZXNIgfXTsNOtgIAIWhwQABABGAAYASISaW5kaXJhIGVudGVycHJpc2VzkgEVd2F0ZXJwcm9vZmluZ19jb21wYW55&fvr=1&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a525c17d913dcc1:0xf70c3d07e0405aa2"
+                  width="100%"
+                  height="100%"
+                  loading="lazy"
+                  allowFullScreen
+                  className="w-full h-full"
+                ></iframe>
+              </div>
             </div>
           </AnimatedSection>
 
