@@ -159,14 +159,24 @@ export default function Contact() {
               ))}
 
               {/* Integrated Map BELOW */}
-             <div className="glass-card rounded-3xl overflow-hidden border-glow h-[250px] md:h-[270px] lg:h-[290px]">
-  <iframe
-  src="https://maps.google.com/maps?q=Indira%20Enterprises%20Pallikaranai%20Chennai&t=&z=15&ie=UTF8&iwloc=&output=embed"
-  className="w-full h-full border-0"
-  loading="lazy"
-    allowFullScreen
-    referrerPolicy="no-referrer-when-downgrade"
-  ></iframe>
+              <div className="space-y-4">
+  <div className="glass-card rounded-3xl overflow-hidden border-glow h-[250px] md:h-[270px] lg:h-[290px]">
+    <iframe
+      src="https://maps.google.com/maps?q=Indira%20Enterprises%20Pallikaranai%20Chennai&z=16&output=embed"
+      className="w-full h-full border-0"
+      loading="lazy"
+      allowFullScreen
+    ></iframe>
+  </div>
+
+  <a
+    href="https://www.google.com/maps?vet=10CAAQoqAOahcKEwjIkPLw3--TAxUAAAAAHQAAAAAQCg..i&pvq=Cg0vZy8xMWZudzE5em4xIhgKEmluZGlyYSBlbnRlcnByaXNlcxACGAM&lqi=ChJpbmRpcmEgZW50ZXJwcmlzZXNIgfXTsNOtgIAIWhwQABABGAAYASISaW5kaXJhIGVudGVycHJpc2VzkgEVd2F0ZXJwcm9vZmluZ19jb21wYW55&fvr=1&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a525c17d913dcc1:0xf70c3d07e0405aa2"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center justify-center w-full btn-premium"
+  >
+    Open Exact Location in Google Maps
+  </a>
 </div>
             </div>
           </AnimatedSection>
