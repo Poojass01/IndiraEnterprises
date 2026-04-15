@@ -16,6 +16,13 @@ export const metadata: Metadata = {
   title: "Indira Enterprises | Renovation, Waterproofing & Structural Strengthening",
   description:
     "Expert solutions in renovation, waterproofing, epoxy flooring, and structural strengthening. Trusted since 2017 in Chennai.",
+  icons: {
+    icon: [
+      { url: "/favicon.ico", type: "image/x-icon", sizes: "any" },
+      { url: "/favicon.ico", rel: "shortcut icon", type: "image/x-icon" },
+    ],
+    apple: [{ url: "/apple-icon.jpeg", type: "image/jpeg" }],
+  },
   keywords: [
     "renovation",
     "waterproofing",
