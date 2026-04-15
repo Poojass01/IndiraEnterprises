@@ -6,6 +6,7 @@ import {
   Mail,
   MapPin,
   Send,
+  CheckCircle2,
 } from "lucide-react";
 import { motion } from "framer-motion";
 import AnimatedSection from "./AnimatedSection";
@@ -158,16 +159,15 @@ export default function Contact() {
               ))}
 
               {/* Integrated Map BELOW */}
-              <div className="glass-card rounded-3xl overflow-hidden border-glow h-[250px] md:h-[270px] lg:h-[290px]">
-                <iframe
-                  src="https://www.google.com/maps?vet=10CAAQoqAOahcKEwjIkPLw3--TAxUAAAAAHQAAAAAQCg..i&pvq=Cg0vZy8xMWZudzE5em4xIhgKEmluZGlyYSBlbnRlcnByaXNlcxACGAM&lqi=ChJpbmRpcmEgZW50ZXJwcmlzZXNIgfXTsNOtgIAIWhwQABABGAAYASISaW5kaXJhIGVudGVycHJpc2VzkgEVd2F0ZXJwcm9vZmluZ19jb21wYW55&fvr=1&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x3a525c17d913dcc1:0xf70c3d07e0405aa2"
-                  width="100%"
-                  height="100%"
-                  loading="lazy"
-                  allowFullScreen
-                  className="w-full h-full"
-                ></iframe>
-              </div>
+             <div className="glass-card rounded-3xl overflow-hidden border-glow h-[250px] md:h-[270px] lg:h-[290px]">
+  <iframe
+  src="https://maps.google.com/maps?q=Indira%20Enterprises%20Pallikaranai%20Chennai&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  className="w-full h-full border-0"
+  loading="lazy"
+    allowFullScreen
+    referrerPolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div>
             </div>
           </AnimatedSection>
 
@@ -184,58 +184,64 @@ export default function Contact() {
                 </h3>
               </div>
 
-              <form onSubmit={handleSubmit} className="space-y-5">
-                <input
-                  type="text"
-                  name="name"
-                  required
-                  placeholder="Your Name"
-                  className="glass-input w-full"
-                />
-
-                <input
-                  type="email"
-                  name="email"
-                  required
-                  placeholder="Email Address"
-                  className="glass-input w-full"
-                />
-
-                <input
-                  type="tel"
-                  name="phone"
-                  required
-                  placeholder="Phone Number"
-                  className="glass-input w-full"
-                />
-
-                <textarea
-                  rows={5}
-                  name="message"
-                  required
-                  placeholder="Tell us about your project..."
-                  className="glass-input w-full resize-none"
-                />
-
-                {errorMessage ? (
-                  <p className="text-sm text-rose-300">{errorMessage}</p>
-                ) : null}
-
-                <button
-                  type="submit"
-                  disabled={isSubmitting}
-                  className="btn-premium w-full flex items-center justify-center gap-2"
-                >
-                  <Send className="w-4 h-4" />
-                  {isSubmitting ? "Sending..." : "Send Message"}
-                </button>
-
-                {submitted ? (
-                  <p className="text-sm text-teal text-center">
+              {submitted ? (
+                <div className="text-center py-16">
+                  <CheckCircle2 className="w-14 h-14 text-teal mx-auto mb-4" />
+                  <h4 className="text-xl font-semibold text-white">
                     Message Sent!
+                  </h4>
+                  <p className="text-slate-400 mt-2">
+                    We&apos;ll get back to you soon.
                   </p>
-                ) : null}
-              </form>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-5">
+                  <input
+                    type="text"
+                    name="name"
+                    required
+                    placeholder="Your Name"
+                    className="glass-input w-full"
+                  />
+
+                  <input
+                    type="email"
+                    name="email"
+                    required
+                    placeholder="Email Address"
+                    className="glass-input w-full"
+                  />
+
+                  <input
+                    type="tel"
+                    name="phone"
+                    required
+                    placeholder="Phone Number"
+                    className="glass-input w-full"
+                  />
+
+                  <textarea
+                    rows={5}
+                    name="message"
+                    required
+                    placeholder="Tell us about your project..."
+                    className="glass-input w-full resize-none"
+                  />
+
+                  {errorMessage ? (
+                    <p className="text-sm text-rose-300">{errorMessage}</p>
+                  ) : null}
+
+                  <button
+                    type="submit"
+                    disabled={isSubmitting}
+                    className="btn-premium w-full flex items-center justify-center gap-2"
+                  >
+                    <Send className="w-4 h-4" />
+                    {isSubmitting ? "Sending..." : "Send Message"}
+                  </button>
+                </form>
+              )}
             </div>
           </AnimatedSection>
         </div>
