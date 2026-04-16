@@ -1,7 +1,7 @@
-"use client";
+﻿"use client";
 
 
-import { FaInstagram, FaYoutube, FaBuilding } from "react-icons/fa";
+import { FaInstagram, FaYoutube } from "react-icons/fa";
 
 const socialLinks = [
   {
@@ -152,7 +152,7 @@ export default function Footer() {
             <ul className="space-y-4 text-sm text-[#f8fafc]/90">
               <li>
                 <a href="tel:+918870902530" className="hover:text-teal transition">
-                  +91 8870 9025 30
+                  +91 8870902530
                 </a>
               </li>
 
@@ -171,18 +171,17 @@ export default function Footer() {
         </div>
 
         {/* Bottom */}
-        <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="mt-16 pt-8 border-t border-white/10 flex items-center justify-center">
           
-          <p className="text-xs text-[#f8fafc]/80">
+          <p className="text-center text-base md:text-lg text-[#f8fafc]/80">
             © {new Date().getFullYear()} Indira Enterprises. All rights reserved.
           </p>
 
-          <p className="text-xs text-[#f8fafc]/70">
-            GSTIN: 33EVTPK1784H1Z3
-          </p>
+        
         </div>
       </div>
     </footer>
   );
   
 }
+

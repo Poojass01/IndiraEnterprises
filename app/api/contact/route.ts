@@ -72,7 +72,7 @@ export async function POST(request: Request) {
       from: `Indira Enterprises <${senderEmail}>`,
       to: [recipientEmail],
       replyTo: [email],
-      subject: `New Lead from website ${name}`,
+      subject: `New Lead from website - ${name}`,
       text: [
         "New Lead Enquiry",
         "",
