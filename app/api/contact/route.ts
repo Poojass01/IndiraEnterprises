@@ -11,7 +11,7 @@ type ContactPayload = {
   message?: unknown;
 };
 
-const recipientEmail = "poojabtech2023@gmail.com";
+const recipientEmail = "indiraenterprisesdm@gmail.com";
 const senderEmail = process.env.CONTACT_FROM_EMAIL || "onboarding@resend.dev";
 
 function toSafeString(value: unknown) {
